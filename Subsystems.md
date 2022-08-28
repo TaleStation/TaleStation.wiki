@@ -28,10 +28,10 @@ Getting shot, beat up, burned, or just suffering the general woes of being a spa
 ### Shock
 
 Shock is very fatal if isn't treater quickly. People can suffer a myocardial infraction (heart attack) if they're not treated.
-Treating shock is relatively easy. 
+Treating shock is relatively easy. Use a designated shock blanket to help stabilize body temp, as well as pain killers to help with the pain.
 
 ## Curing pain
-In emergency medkits, there are emergency blankets. These are blankets that must be draped around a user (their neck slot) and turned on. They'll warm them up, stabilizing them a bit. It can also be used as a way to keep players warm, and feeding them pain medications. If they're suffering from other things (blood loss, an embedded object) treat those first and foremost while dealing with shock.
+In emergency medkits, there are shock blankets. These are blankets that must be draped around a user (their neck slot) and turned on. They'll warm them up, stabilizing them a bit. It can also be used as a way to keep players warm, and feeding them pain medications. If they're suffering from other things (blood loss, an embedded object) treat those first and foremost while dealing with shock.
 
 ### Pain Tools
 
