@@ -56,12 +56,14 @@ Treating shock is relatively easy.
 ## Curing pain
 In emergency medkits, there are emergency blankets. These are blankets that must be draped around a user (their neck slot) and turned on. They'll warm them up, stabilizing them a bit. It can also be used as a way to keep players warm, and feeding them pain medications. If they're suffering from other things (blood loss, an embedded object) treat those first and foremost while dealing with shock.
 
-### Medications and Tools
+### Pain Tools
 
 Emergency medkits contain a handful of pain related tools, as mentioned earlier. They'll also contain a bottle of pain killers.
 NanoDrugs will contain two bottles of painkillers as well.
 The NanoMed Plus will contain a shock blanket, and hot/cold packs.
 The NanoMed (wall) will contain the same as the plus version, but at a lesser quantity. 
+
+### Pain Medications
 
 Certain reagents have been buffed to make them more compatible with pain.
 
