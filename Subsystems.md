@@ -66,101 +66,30 @@ The NanoMed (wall) will contain the same as the plus version, but at a lesser qu
 ### Pain Medications
 
 Certain reagents have been buffed to make them more compatible with pain.
+| Reagent | Pain Modifier | Notes |
+| ------- | ------------- | ----- |
+| Morphine | 0.5 | 25~30u will cause the **Opioids** addiction. |
+| Muscle Stimulant | 0.5 | Same as morphine, but without the risk. |
+| Epinephrine | 0.9 | - |
+| Atropine | 0.8 | - |
+| Miner Salve | 0.75 | - |
+| Determination | 0.5 | You're dying, pain shouldn't matter to you. |
+| Space Drugs | 0.8 | High as a kite, and you could care less. | 
+| Medicinal Ethanol | 0.75 | - |
+| Healium | 0.75 | - |
+| Cryoxadone | 0.5 | - |
+| Stimulants | 0.5 | - |
+| Changeling Adrenaline | 0.5 | Lings gotta move. |
 
-- Morphine
+### Pain unique chemicals/reagents
 
-Has a pain modifier of 0.5
-Downing 25~30u may cause the opioids addiction. 
-
-- Muscle stimulant
-
-Same as morphine but without the downside of potential addiction.
-
-- Epinephrine
-
-Has a pain modifier of 0.9
-
-- Atropine
-
-Has a pain modifier of 0.8.
-
-- Miner Salve
-
-Has a pain modifier of 0.75.
-
-- Determination
-
-Has a pain modifier of 0.5.
-
-- Space Drugs
-
-Has a pain modifier of 0.8
-
-- Painkiller ethanol
-
-Has a pain modifier of 0.75.
-
-- Healium 
-
-Has a pain modifier of 0.75.
-
-- Cryoxadone
-
-Has a pain modifier of 0.5.
-
-- Stimulants
-
-Has a pain modifier of 0.5.
-
-- Changeling Adrenaline
-
-Has a pain modifier of 0.5.
-
-**// Chemicals below here are new/pain unique! //**
-
-- Aspirin
-
-Catalyst required: 1u of acid.
-Synthesized by: 1u each of salicylic acid, acetone and oxygen.
-Has a pain modifier of 0.6.
-
-- Paracetamol
-
-Synthesized by: 1u each of phenol, acetone, hydrogen, oxygen and nitric acid.
-Has a pain modifier of 0.6.
-
-- Ibuprofen
-
-Synthesized by: 1u each of propionic acid, phenol, oxygen and hydrogen.
-Has a pain modifier of 0.6.
-
-- Aspirin Paracetamol Caffeine mixture 
-
-Synthesized by: 1u each of aspirin, paracetamol and coffee.
-Name suggests what it is. Treats moderate pain with low dosage. Toxic with higher.
-Has a pain modifier of 0.75.
-
-- Oxycodone
-
-Synthesized by: juicing poppies
-Overdosing can result in a heart attack.
-Overdoses in 15~20u. Causes opioids addiction.
-Has a pain modifier of 0.4.
-
-**// Not pain specific chems //**
-
-- Dimenhydrinate
-
-Synthesized by: 1u each of diphenhydramine, nitrogen and chlorine. 
-Good against nausea.
-
-- Ondansetron
-
-Requires catalyst : 3u of ethanol.
-Synthesized by: 1u each of oil, nitrogen and oxygen.
-Same as Dimenhydrinate, but easier to make.
-
-- Proionoic acid
-
-Synthesized by: 1u each of carbon, oxygen, and hydrogen.
-Required to make Ibuprofen. 
+| Reagent | Pain Modifier | Recipe | Notes | 
+| ------- | ------------- | ------ | ----- |
+| Aspirin | 0.6 | 1u of Salyclic acid, Acetone and Oxygen | Requires catalyst: 1u of Sulfuric Acid | 
+| Paracetamol | 0.6 | 1u each of Phenol, Acetone, Hydrogen, Oxygen and Nitric Acid | - |
+| Ibuprofen | 0.6 | 1u each of Propionic Acid, Phenol, Oxygen and Hydrogen | - | 
+| Aspirin Paracetamol Caffine | 0.75 | 1u each | Treats moderate pain. Toxin in high doses | 
+| Oxycodone | 0.4 | Juice poppies | 15~20u will cause the **Opioids** addiction. May also cause heart attack if overdosed. |
+| Propinoic Acid | - | 1u each of Carbon, Oxygen and Hydrogen | Required to make Aspirin and Ibuprofen. | 
+| Dimenhydrinate | - | 1u each of Dipenhydramine, nitrogen and chlorine | Good for nausea. | 
+| Ondansetron | - | 1u eeach of Oil, Nitrogen and Oxygen | Requires catalyst: 3u of Ethanol. Easier than Dimenhydrinate. |
