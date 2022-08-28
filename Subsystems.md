@@ -25,7 +25,7 @@ Getting shot, beat up, burned, or just suffering the general woes of being a spa
 | Medium | Increased stuttering, jitteriness and dizziness duration. People may suffer stamina loss. People may drop things. People rarely may suffer shock. | Things will ache and feel sore more. | 
 | High | Increased stuttering, jitteriness and dizziness duration. | - | 
 
-- Shock
+### Shock
 
 Shock is very fatal if isn't treater quickly. People can suffer a myocardial infraction (heart attack) if they're not treated.
 Treating shock is relatively easy. 
