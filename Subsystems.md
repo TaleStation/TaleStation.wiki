@@ -10,43 +10,20 @@ Getting shot, beat up, burned, or just suffering the general woes of being a spa
 
 ### Damage Effects
 
-- Brute
-
-Affects the targeted limb.
-
-- Burns
-
-Affects targeted limb.
-Scales with the strength of burns.
-
-- Toxins
-
-Pain dealt to chest region (and stomach/liver).
-The toxin pain damage is scaled off the livers toxin tolerance, damage, and stomach damage.
-
-- Oxyloss
-
-Pain dealt to chest and head region.
-Pain scales with how damaged your lungs are, and how high your oxyloss is.
+| Damage Type | Notes |
+| ----------- | ----- |
+| Brute | Affects targeted limb |
+| Burn | Affects targeted limb. Scales with strength of burn |
+| Toxins | Pain dealt to chest region (stomach and liver). Scales off of liver toxin tolerance and liver/stomach damage |
+| OxyLoss | Pain dealt to chest and head region. Scales off how damaged lungs are and OxyLoss. |
 
 ### Pain Effects
 
-- Low pain levels
-
-Things will ache and feel sore.
-People may suffer stuttering, jitteriness, and dizziness.
-
-- Medium pain levels
-
-Things will ache more and feel even more sore.
-People will suffer from stuttering, jitteriness and dizziness more.
-People may kneel over, being dealt stamina. 
-People may rarely suffer from shock, which'll shut their body down.
-People may drop whatever they may be holding.
-
-- High pain levels
-
-Most of the previously stated things are only exacerbated with extreme amounts of pain.
+| Level | Mechanical downsides | Notes |
+| ----- | -------------------- | ----- |
+| Low | Low stuttering, jitteriness and dizziness. | Things will ache and feel sore. |
+| Medium | Increased stuttering, jitteriness and dizziness duration. People may suffer stamina loss. People may drop things. People rarely may suffer shock. | Things will ache and feel sore more. | 
+| High | Increased stuttering, jitteriness and dizziness duration. | - | 
 
 - Shock
 
