@@ -27,7 +27,7 @@ Getting shot, beat up, burned, or just suffering the general woes of being a spa
 
 ### Shock
 
-Shock is very fatal if isn't treater quickly. Can suffer a myocardial infraction (heart attack) if they're not treated.
+Shock is very fatal if isn't treated quickly. Can suffer a myocardial infraction (heart attack) if not treated in time.
 Treating shock is relatively easy. Use a designated shock blanket to help stabilize body temp, as well as pain killers to help with the pain.
 
 ## Curing pain
@@ -69,4 +69,4 @@ Certain reagents have been buffed to make them more compatible with pain.
 | Oxycodone | 0.4 | Juice poppies | 15~20u will cause the **Opioids** addiction. May also cause heart attack if overdosed. |
 | Propinoic Acid | - | 1u each of Carbon, Oxygen and Hydrogen | Required to make Aspirin and Ibuprofen. | 
 | Dimenhydrinate | - | 1u each of Dipenhydramine, nitrogen and chlorine | Good for nausea. | 
-| Ondansetron | - | 1u eeach of Oil, Nitrogen and Oxygen | Requires catalyst: 3u of Ethanol. Easier than Dimenhydrinate. |
+| Ondansetron | - | 1u each of Oil, Nitrogen and Oxygen | Requires catalyst: 3u of Ethanol. Easier than Dimenhydrinate. |
