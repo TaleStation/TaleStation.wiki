@@ -22,12 +22,12 @@ Getting shot, beat up, burned, or just suffering the general woes of being a spa
 | Level | Mechanical downsides | Notes |
 | ----- | -------------------- | ----- |
 | Low | Low stuttering, jitteriness and dizziness. | Things will ache and feel sore. |
-| Medium | Increased stuttering, jitteriness and dizziness duration. People may suffer stamina loss. People may drop things. People rarely may suffer shock. | Things will ache and feel sore more. | 
+| Medium | Increased stuttering, jitteriness and dizziness duration. May suffer stamina loss, drop things or rarely may suffer shock. | Things will ache and feel sore more. | 
 | High | Increased stuttering, jitteriness and dizziness duration. | - | 
 
 ### Shock
 
-Shock is very fatal if isn't treater quickly. People can suffer a myocardial infraction (heart attack) if they're not treated.
+Shock is very fatal if isn't treater quickly. Can suffer a myocardial infraction (heart attack) if they're not treated.
 Treating shock is relatively easy. Use a designated shock blanket to help stabilize body temp, as well as pain killers to help with the pain.
 
 ## Curing pain
