@@ -1,4 +1,4 @@
-This page will contain information about subsystems, AKA things that can affect you during a round (like atmos).
+Subsystems are best describe as Atmospherics. Its a thing, in the game, meant to drive you crazy. Or not.
 
 # Pain
 Pain is a response system.
