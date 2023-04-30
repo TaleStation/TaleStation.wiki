@@ -1,4 +1,4 @@
-This page will contain information about JollyStation's unique jobs.
+This page will contain information about TaleStation's unique jobs.
 
 # Command
 
