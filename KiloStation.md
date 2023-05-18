@@ -1,4 +1,4 @@
-<img align ="right" img src="https://github.com/TaleStation/TaleStation/assets/70232195/f3c1ba3b-c34d-43a9-8704-2f0a204a82a8" width="750" height="750">
+<img align ="right" img src="https://github.com/TaleStation/TaleStation/assets/70232195/f3c1ba3b-c34d-43a9-8704-2f0a204a82a8" width="500" height="500">
 
 ## About
 KiloStation was sanctioned from /tg/station on May 4th, 2023 ([PR link](https://github.com/TaleStation/TaleStation/pull/5625)).
