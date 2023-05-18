@@ -1,1 +1,0 @@
-This page will contain more in-depth information about contributing.
