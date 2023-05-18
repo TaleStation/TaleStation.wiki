@@ -10,12 +10,19 @@ Limas first floor comprises of never-ending maintenance tunnels. However, the HF
 
 ### Upper Level
 Limas second floor (main floor) comprises the bulk of the departments, as well as the general common areas (bar for instance).
+
 Directly north is arrivals, dorms and some common areas.
+
 Security occupies the north west portion of the station, with the chapel right next to it. 
+
 Going east, science occupies most of the eastern wing of Lima. 
+
 South east is where the Bridge, and further out, AI sat/Tcomms is located. 
+
 South west is atmospherics, with directly west being the bulk of engineering and the engine room itself. 
+
 In the center of the station is the bulk of service on the left, with medical on the right. 
+
 Cargo is south of the bar, but north of departures.
 
 ---
