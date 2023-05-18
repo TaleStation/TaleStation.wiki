@@ -1,4 +1,12 @@
-### Rotation Maps
+## Jobs
+- [[Asset Protection]]
+- [[Bridge Officer]]
+- [[Xenobiologist]]
+
+### Removed Jobs
+- [[Ordnance Technician]]
+
+## Rotation Maps
 - [[KiloStation]]
 - [[LimaStation]]
 - [[PubbyStation]]
@@ -11,6 +19,6 @@
 - [North Star](https://tgstation13.org/wiki/The_North_Star)
 - [TramStation](https://tgstation13.org/wiki/Tramstation)
 
-### Species
+## Species
 - [[Tajaran]]
 - [[Skrell]]
