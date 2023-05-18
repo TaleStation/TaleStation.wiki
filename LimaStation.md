@@ -3,7 +3,7 @@
 
 ## About
 
-LimaStation is comprised of two Z levels, the bottom (left) and the top (right).
+LimaStation is comprised of two Z levels, the bottom (top) and the top (bottom).
 
 ### Bottom Level
 Limas first floor comprises of never-ending maintenance tunnels. However, the HFR room, Chemistry Lab, Xenobiology slime pens and some service/common areas can be found down here (like botanys bee room).
