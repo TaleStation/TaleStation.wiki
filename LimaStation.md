@@ -1,5 +1,5 @@
-<img align ="right" img src="https://github.com/TaleStation/TaleStation/assets/70232195/a9c1462a-296a-4d40-adfc-51e43f2316a5" width="500" height="500">
 <img align ="right" img src="https://github.com/TaleStation/TaleStation/assets/70232195/096ad1ec-c695-4342-9e86-1461004f0066" width="500" height="500">
+<img align ="right" img src="https://github.com/TaleStation/TaleStation/assets/70232195/a9c1462a-296a-4d40-adfc-51e43f2316a5" width="500" height="500">
 
 ## About
 
