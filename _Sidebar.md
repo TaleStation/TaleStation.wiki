@@ -1,3 +1,8 @@
+## Contributing
+- [[Getting Started]]
+- [[Mapping]]
+- [[Spriting]]
+
 ## Jobs
 - [[Asset Protection]]
 - [[Bridge Officer]]
@@ -22,3 +27,6 @@
 ## Species
 - [[Tajaran]]
 - [[Skrell]]
+
+## Subsystems
+- [[Pain]]
