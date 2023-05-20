@@ -1,6 +1,11 @@
-Pain is a response system.
+## About
+Pain is a response system. Whenever you take any sort of damage, be it brute or burn, you'll suffer a degree of pain as a result.
 
-Whenever you get hurt, be it from being shot at or being attacked, you'll be in a degree of pain. Pain can affect any limb region a carbon can have, however, they need to be a **valid** limb (chainsaw arms are not a valid limb).
+Pain can affect anybody part, and each body part has a maximum tolerance" to pain. These are internal values to determine the overall pain level. The external limbs have the lowest tolerance at 70, the head at 100, and the chest with maximum at 120. 
+
+Certain species and body parts will have predetermined pain modifiers. These can be higher or lower than the default (which is 1). 
+
+Pain will throw alerts to individuals depending on their total amount of pain.
 
 ## Damage and Effects of Pain
 Pain is caused my a myriad of things.
