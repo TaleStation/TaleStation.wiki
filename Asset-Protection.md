@@ -69,3 +69,5 @@ Your choices should be logical, but shouldn't result in your death. Move the Hea
 
 ## History
 On other servers, this role is known as the Blueshield. The Asset Protection does take inspiration from the Blueshield, but is _not_ the same. 
+
+The Asset Protections outfit is based off the [Half Life 1 Guards](https://static.wikia.nocookie.net/half-life/images/7/75/Security_Guards_complete.jpg/revision/latest/scale-to-width-down/1000?cb=20091023185146&path-prefix=en), with the exception of a helmet.
