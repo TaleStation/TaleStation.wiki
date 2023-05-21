@@ -1,7 +1,7 @@
 ## About
 Access: All basic department access, bridge
 
-Difficulty: Hard
+Difficulty: IMPOSSIBLE
 
 Supervisors: The Heads of Staff
 
