@@ -47,3 +47,9 @@ The following table highlights new plants in code:
 | None yet :( | | |
 
 Xenobotany specific plants cannot be grown in regular hydroponic trays, cannot be processed by regular seed extractors OR be stored in them. Xenobotany seeds must be planted and stored in their specific Xenobotany hydroponic trays and seed extractors.
+
+## History
+
+Xenobiologist was first added to the game [here](https://github.com/TaleStation/JollyStation-Commit-Archive/commit/2275a07c43ce5ae9f411ef366c03e1ca836a2e71) on January 30th, 2021, alongside Toxicologist (Ordnance Technician).
+
+Xenobiologist had a small content expansion/framework set for it called Xenobotany ([PR](https://github.com/TaleStation/TaleStation/pull/1205)) which was merged on July 4th, 2022.
