@@ -99,6 +99,12 @@ In the event you find yourself actually banned from the Discord Server, you may 
 
 # Flavor Text
 
+Flavor text is an extension of a players character. It can be useful information, descriptive, anything within reason that doesn't break server rules.
+
+Flavor text is **required** to join/observe the round. You require a **minimum of 125 characters** to be allowed in.
+
+There are also three kinds of flavor text for records: Medical, Security and General.
+
 # Pixelshifting
 
 # Local Out of Character
