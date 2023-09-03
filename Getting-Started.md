@@ -96,3 +96,13 @@ In the event you find you're banned from the Game Server or role banned in the D
 In the event you find yourself actually banned from the Discord Server, you may email talestation13@gmail.com. Please make sure you have Unban Appeal in the title.
 
 </details>
+
+# Flavor Text
+
+# Pixelshifting
+
+# Local Out of Character
+
+# TaleStation's Unique Jobs
+
+# TaleStation's Unique Subsystem: Pain
