@@ -2,8 +2,8 @@
 - [[Getting Started]]
 
 ## Contributing
-- [[Mapping]]
-- [[Spriting]]
+- [[Mapping Guide]]
+- [[Spriting Guide]]
 
 ## Jobs
 - [[Asset Protection]]
