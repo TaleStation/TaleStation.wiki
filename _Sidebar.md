@@ -1,5 +1,7 @@
-## Contributing
+## General
 - [[Getting Started]]
+
+## Contributing
 - [[Mapping]]
 - [[Spriting]]
 
