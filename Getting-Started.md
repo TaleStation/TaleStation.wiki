@@ -12,6 +12,8 @@ Flavor text is **required** to join/observe the round. You require a **minimum o
 
 There are also three kinds of extended flavor text for records: Medical, Security and General.
 
+It's completely OK to hide deep lore/special information in your characters records. Be the captain of your own destiny.
+
 Specific rules and policy about Flavor Text can be found [here]().
 
 ## Regular Flavor Text
@@ -29,6 +31,7 @@ However, keep in mind creating "junk" flavor text is a banable offense. So, what
 ## General Records
 
 <img align ="right" img src="https://github.com/TaleStation/TaleStation/assets/70232195/f8d1b4be-c590-47a6-a136-408ed417266e">
+
 General records are viewable on all data consoles (med records, sec records). The information here is what it implies to be; general! Information of your characters past, things they've done, stuff you'd expect to be on a general record. 
 
 It's in your hands to determine what you think would best fit here.
@@ -36,11 +39,28 @@ It's in your hands to determine what you think would best fit here.
 ## Medical Records
 
 <img align ="right" img src="https://github.com/TaleStation/TaleStation/assets/70232195/92a5600f-006f-4e7e-957c-27c277a525fc">
+
 Medical records are as the name suggest: Medical records! You can keep a laundry list of medical aliments that have plagued your character
 
-Fracture a wrist, caught the plague there, recloned on this date, so on and so fourth. 
+Fracture a wrist, caught the plague there, recloned on this date, so on and so fourth. You can even mention their quirks here, and how/why they came to be (in the instance of paraplegic or blindness). 
 
 ## Security Records
+
+<img align ="right" img src="https://github.com/TaleStation/TaleStation/assets/70232195/afffc468-ce49-4e54-922a-4b0c50f805d5">
+
+Like medical records, security records are as the name suggest.
+
+Security records can go more in depth on what crimes your character has committed, from grand theft to petty littering. Keep in mind, however, keep in mind your records shouldn't be too "grand". If your character is known to kill captains and blow up stations, in a logical sense, NT wouldn't dare hire them and certainly put them on a "do not hire" list of sorts (or kill them on sight).
+
+Security records can be tame, but they can't be too grand. Of all records present, sec records need to be the most thought out and written carefully.
+
+## OOC Notes
+
+<img align ="right" img src="https://github.com/TaleStation/TaleStation/assets/70232195/29357bcf-7ebc-4c90-bd8e-e3be8c16a7a7">
+
+OOC Notes are a way to explain whats going on with your character. If you're new to the server, don't be shy! You can let people know here, and its okay! You can also use this area to deem if antagonists can attack you without any proper consent in LOOC beforehand. 
+
+OOC notes are your key to maintaining comfortable play. However, like with general flavor text, putting junk in OOC notes can get you into trouble. Keep it informative!
 
 # Pixelshifting
 
