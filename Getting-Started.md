@@ -62,6 +62,14 @@ OOC Notes are a way to explain whats going on with your character. If you're new
 
 OOC notes are your key to maintaining comfortable play. However, like with general flavor text, putting junk in OOC notes can get you into trouble. Keep it informative!
 
+## Flavor Text Examine Panel
+
+<img align="right" img src="https://github.com/TaleStation/TaleStation/assets/70232195/9062de28-5d9d-4674-a7f1-3a9d1ebae011">
+
+This is where your normal flavor text is displayed. Kinda neat, isn't it?
+
+Keep in mind, however, certain items can "obstruct" your flavor text, making it, well, obstructed. In this state, your flavor text is rendered unviewable. Keep that in mind if you're going for some sort of sabotage mission. 
+
 # Pixelshifting
 
 # Local Out of Character
