@@ -1,4 +1,5 @@
 ## General
+- [[Rules]]
 - [[Getting Started]]
 
 ## Contributing
