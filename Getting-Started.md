@@ -64,13 +64,17 @@ OOC notes are your key to maintaining comfortable play. However, like with gener
 
 ## Flavor Text Examine Panel
 
-<img align="right" img src="https://github.com/TaleStation/TaleStation/assets/70232195/9062de28-5d9d-4674-a7f1-3a9d1ebae011">
+<img align="right" width=600 img src="https://github.com/TaleStation/TaleStation/assets/70232195/9062de28-5d9d-4674-a7f1-3a9d1ebae011">
 
 This is where your normal flavor text is displayed. Kinda neat, isn't it?
 
-Keep in mind, however, certain items can "obstruct" your flavor text, making it, well, obstructed. In this state, your flavor text is rendered unviewable. Keep that in mind if you're going for some sort of sabotage mission. 
+Keep in mind, however, certain items can "obstruct" your flavor text, making it, well, obstructed. In this state, your flavor text is rendered unviewable. Keep that in mind if you're going for some sort of sabotage mission.
 
 # Pixelshifting
+Pixel shifting allows you to freely adjust the position of your character on a tile. If pixel-shifted far enough from the center of a tile, others can pass through your space without bumping into or swapping places with you; great for leaning against walls or objects.
+
+To use pixel shift, hold down the keybind (defaults to `B`, but can be changed in Game Preferences -> Keybinds -> Movement) and use the movement keys.<br>
+<img src="https://github.com/TaleStation/TaleStation/assets/105393050/69c0f6a7-02d8-48f8-b99d-8c9752ca58f0" width=300>
 
 # Local Out of Character
 
