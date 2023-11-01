@@ -4,7 +4,7 @@ Server Rules govern the game server itself. Players may be banned from the game 
 
 Discord Rules govern the Discord server itself. Discord bans (being banned from the Discord by using Discords ban itself) are rarely ever used, instead users are given a role that restricts them from most of the Discord. In the event a user finds themselves banned like this, please refer to the appeals portion of this page.
 
-#### # Rules
+# Rules
 
 TaleStation's Rules are split up into two sections: Game Server and Discord Server.
 
