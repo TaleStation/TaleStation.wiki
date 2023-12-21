@@ -28,6 +28,7 @@
 - [TramStation](https://tgstation13.org/wiki/Tramstation)
 
 ## Species
+- [[Avian]]
 - [[Tajaran]]
 - [[Skrell]]
 
