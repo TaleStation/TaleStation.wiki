@@ -1,19 +1,20 @@
 <h1 style="font-size:500"> <div align="center"> Welcome to the TaleStation Wiki!</div> </h1>
 
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<img style="float:right;" src="https://github.com/TaleStation/TaleStation/assets/70232195/63e3ec74-a2e0-44ec-9ef0-5e720896ad32" width="500" height="500">
+<p align="center"><img src="https://github.com/TaleStation/TaleStation/assets/70232195/63e3ec74-a2e0-44ec-9ef0-5e720896ad32" width="500" height="500"></p>
+
+***
 
 ### Navigation
-[Important Links](#importantlinks)
+[Important Links](#important-links)
 
 [Rules](#rules)
 
-[Purpose Statement](#purposestatement)
+[Purpose Statement](#purpose-statement)
 <a name="headers"/>
 
 ## Important Links
 
-Server IP **byond://join.shiptest.net:1565**
+Server IP: `byond://join.shiptest.net:1565`
 
 [GitHub](https://github.com/TaleStation/TaleStation)
 
@@ -26,8 +27,8 @@ Server IP **byond://join.shiptest.net:1565**
 [Discord Server](https://discord.gg/Pu3SEDws9J)
 
 ## Rules
-
-This page contains a snippet of the [[Rules]] page. Please check out the page itself for more information.
+> [!NOTE]  
+> This section is only a snippet of the [[Rules]] page. Please check out the page itself for more information.
 
 TaleStation's Rules are split up into two sections: Game Server and Discord Server.
 
@@ -126,13 +127,13 @@ In the event you find yourself actually banned from the Discord Server, you may 
 
 ## Purpose Statement
 
-TaleStation is a non erotic, adult roleplay server.
+TaleStation is a non-erotic, adult roleplay server.
 We want to create a server where everyone and anyone can come and make a story for their characters. 
 Classically, we'd be considered a "HRP" server, but we just want to be known as a true "RP" server. Interactions is key!
 
 The environment here at TaleStation should be friendly to approach OOCly. If you have any issues, never be afraid to ahelp or ask staff. We'll try our best to answer questions you may have. Secondly, we want our players to be **as inclusive** as possible. Dramas, tragedies, and comedies abound. Try to include new people to your groups! Who knows, you may just make a new friend.
 
-TaleStation aims to create an atmosphere rich with drama, tragedies, comedies and more. Each story created by every player is unique in its own right; you don't need to be a writer either! Medbay was bombed! The CMO is missing- and there's a chef in the middle of chemistry.. what could this mean?! Each story doesn't need to be thoroughly planned out - it can be on a whim, its perfectly OKAY! Stories can be a shift long or span across multiple shifts, the choice is yours!
+TaleStation aims to create an atmosphere rich with drama, tragedies, comedies, and more. Each story created by every player is unique in its own right; you don't need to be a writer either! Medbay was bombed! The CMO is missing- and there's a chef in the middle of chemistry.. what could this mean?! Each story doesn't need to be thoroughly planned out - it can be on a whim, it's perfectly OKAY! Stories can be a shift long or span across multiple shifts, the choice is yours!
 
 Together, as players and staff, we aim to make TaleStation an enjoyable experience for those who aren't so RP heavy and those who enjoy RP.
 
