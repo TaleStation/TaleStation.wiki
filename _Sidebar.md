@@ -13,19 +13,69 @@
 - [[Bridge Officer]]
 
 ### Command
+- [[Site Director]]
+- [[Asset Clerk]]
+- [[Research Director]]
+- [[Site Foreman]]
+- [[Medical Director]]
+- [[Quartermaster]]
+- [[Head of Security]]
 
 ### Security
+- [[Head of Security]]
+- [[Detective]]
+- [[Prisoner]]
+- [[Security Officer]]
+- [[Warden]]
 
 ### Engineering
+- [[Site Forman]]
+- [[Atmospherics Technician]]
+- [[Station Engineer]]
 
 ### Science
+- [[Research Director]]
+- [[Geneticist]]
+- [[Roboticist]]
+- [[Scientist]]
 - [[Xenobiologist]]
 
 ### Medical
+- [[Medical Director]]
+- [[Chemist]]
+- [[Coroner]]
+- [[Medical Doctor]]
+- [[Paramedic]]
+- [[Psychologist]]
+- [[Virologist]]
 
 ### Cargo
+- [[Quartermaster]]
+- [[Bitrunner]]
+- [[Cargo Technician]]
+- [[Shaft Miner]]
 
 ### Service
+- [[Asset Clerk]]
+- [[Bartender]]
+- [[Botanist]]
+- [[Chaplain]]
+- [[Clown]]
+- [[Cook]]
+- [[Curator]]
+- [[Janitor]]
+- [[Lawyer]]
+- [[Mime]]
+
+### Uncategorized/Civilian
+- [[Assistant]]
+
+### Silicon
+- [[AI]]
+- [[Cyborg]]
+- [[Drone]]
+- [[Personal AI]]
+- [[Positronic Brain]]
 
 ### Removed Jobs
 - [[Ordnance Technician]]
