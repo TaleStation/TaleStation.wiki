@@ -7,9 +7,25 @@
 - [[Spriting Guide]]
 
 ## Jobs
+
+### Unique
 - [[Asset Protection]]
 - [[Bridge Officer]]
+
+### Command
+
+### Security
+
+### Engineering
+
+### Science
 - [[Xenobiologist]]
+
+### Medical
+
+### Cargo
+
+### Service
 
 ### Removed Jobs
 - [[Ordnance Technician]]
