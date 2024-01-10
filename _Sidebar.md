@@ -3,7 +3,7 @@
 - [[Getting Started]]
 
 ## Contributing
-- [[Mapping Guide]]
+- [Mapping Guide](https://hackmd.io/@talestation/BktFnXQon)
 - [[Spriting Guide]]
 
 ## Jobs
