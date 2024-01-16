@@ -1,15 +1,22 @@
-## About
-Access: All basic department access, bridge
+<table width="100%">
+<td colspan="2"; align="center"> <strong>COMMAND STAFF</strong></td>
+<tr class="even">
+<td width="150" align="center">
 
-Difficulty: IMPOSSIBLE
-
-Supervisors: The Heads of Staff
-
-Duties: Protecting the Heads of Staff, acting like a security officer when they're not, watching the Site Director getting merked by the same Assistant from the 10th time
-
-Guides:
-
-Quote: _Yeah I'm the LAW.. Of the Bridge Officer. Get me some more coffee._
+![ap_big](https://github.com/TaleStation/TaleStation/assets/70232195/7296f090-bb49-4002-bc1d-df7c10e10b80)
+<br>
+<strong>Asset Protection</strong></td>
+<td>
+<strong>Access:</strong> Bridge<br>
+<strong>Additional Access:</strong> Basic Department Access<br>
+<strong>Difficulty:</strong> IMPOSSIBLE<br>
+<strong>Supervisors:</strong> The Heads of Staff<br>
+<strong>Duties:</strong> Protecting the Heads of Staff, acting like a security officer when they're not, watching the Site Director getting merked by the same Assistant from the 10th time.<br>
+<strong>Guides:</strong> N/A<br>
+<strong>Quote:</strong> <i>Yeah I'm the LAW.. Of the Bridge Officer. Get me some more coffee.<i>
+</td>
+</tr>
+</table>
 
 ## The Site Director is Dead? Oh, Damn..
 The Asset Protection is responsible for ensuring the Heads of Staff stay alive above everything else. Despite having a gun, and access TO guns, they are **not** a security job, and do not care if an Assistant is tiding into cargo, UNLESS said Assistant is attacking the Quartermaster. 
@@ -70,4 +77,4 @@ Your choices should be logical, but shouldn't result in your death. Move the Hea
 ## History
 On other servers, this role is known as the Blueshield. The Asset Protection does take inspiration from the Blueshield, but is _not_ the same. 
 
-The Asset Protections outfit is based off the [Half Life 1 Guards](https://static.wikia.nocookie.net/half-life/images/7/75/Security_Guards_complete.jpg/revision/latest/scale-to-width-down/1000?cb=20091023185146&path-prefix=en), with the exception of a helmet.
+The Asset Protections outfit is based off the [Half Life 1 Guards](https://static.wikia.nocookie.net/half-life/images/a/a2/Barneymodel.jpg/revision/latest?cb=20090429125817&path-prefix=en), with the exception of a helmet.
